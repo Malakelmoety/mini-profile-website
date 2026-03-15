@@ -1,0 +1,173 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #fbc2eb;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* CARDS */
+.card {
+    background-color: #fafafa;
+    width: 340px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #ddd;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* IMAGE */
+.card img {
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 3px solid #a6c1ee;
+}
+
+/* HEADINGS */
+h1, h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* PARAGRAPH */
+p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* SKILLS */
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: #a6c1ee;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 8px;
+
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #fbc2eb;
+    color: #222;
+}
+
+td, th {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+/* CONTACT FORM */
+form {
+    width: 100%;
+    padding: 15px;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #a6c1ee;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fbc2eb;
+}
+
+/* FOOTER */
+footer {
+    background-color: #fffefe;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* CONTACT PAGE CENTERING */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #a6c1ee;
+}
